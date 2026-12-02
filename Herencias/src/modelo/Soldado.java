@@ -1,11 +1,11 @@
-package principal;
+package modelo;
 
 public class Soldado extends Personaje{
 
-	private Arma arma;
+	private String arma;
 	private int armadura;
 	
-	public Soldado(String nombre, int nivel, int puntosVida, Arma arma, int armadura) {
+	public Soldado(String nombre, int nivel, int puntosVida, String arma, int armadura) {
 		super(nombre, nivel, puntosVida);
 		this.arma = arma;
 		this.armadura = armadura;
@@ -15,10 +15,10 @@ public class Soldado extends Personaje{
 	public void play() {
 		switch(arma) {
 		
-		case LANZA:
+		case "Lanza":
 			System.out.println("5 de daño");
 			break;
-		case ESPADA_LARGA:
+		case "Espada larga":
 			System.out.println("6 de daño");
 			break;
 		default:
@@ -43,5 +43,9 @@ public class Soldado extends Personaje{
 		return super.presentarse()+
 				"\nArma: "+arma+
 				"\nArmadura: "+armadura;
+	}
+	
+	public void sl() {
+		System.out.println("Soldado");
 	}
 }

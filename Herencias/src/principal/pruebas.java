@@ -1,12 +1,14 @@
 package principal;
 
+import modelo.*;
+
 public class pruebas {
 	
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
 		Mago m=new Mago("Pepe", 15, 30, 5, Ataque.FUEGO);
-		Soldado s=new Soldado("Paco", 15, 30, Arma.ESPADA_LARGA, 5);
+		Soldado s=new Soldado("Paco", 15, 30, "Espada larga", 5);
 		Campesino c=new Campesino("Pedro", 15, 30, "Azada", 10);
 		
 		int dmg=23;

@@ -14,6 +14,7 @@ public class MainLoggerBasic {
 		handler.setLevel(Level.INFO);
 
 		logger.info("Iniciando el programa");
+		//logger.log(level.INFO, "Alternativa");
 		Calculator calc = new Calculator();
 
 		logger.info("Suma de 3+4");
@@ -32,7 +33,6 @@ public class MainLoggerBasic {
 			calc.div(10, 0);			
 		}catch(ArithmeticException e) {
 			logger.severe("Error"+e.getMessage());
-			
 		}
 		logger.info("Programa finalizado");
 	}
