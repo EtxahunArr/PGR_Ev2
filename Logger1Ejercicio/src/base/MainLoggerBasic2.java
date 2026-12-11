@@ -1,20 +1,28 @@
 package base;
 
+import java.io.IOException;
 import java.util.logging.*;
 
 public class MainLoggerBasic2 {
 
 	public static void main(String[] args) {
 		Logger logger=Logger.getLogger(MainLoggerBasic2.class.getName());
-		
 		logger.setUseParentHandlers(false);
 		
-		Handler handler=new FileHandler();
-		logger.addHandler(handler);
-		handler.setLevel(Level.INFO);
+		FileHandler filehandler=null;
 
-		logger.info("Iniciando el programa");
-		//logger.log(level.INFO, "Alternativa");
+		try {
+			filehandler=new FileHandler("logs/calculadora.log",true);	
+			filehandler.setLevel(Level.ALL);
+			filehandler.setFormatter(new SimpleFormatter());
+			logger.addHandler(filehandler);
+		} catch (IOException e) {
+			System.err.println("No se ha podido crear el fichero: "+e.getMessage());
+			return;
+		}
+		
+		logger.setLevel(Level.ALL);
+
 		Calculator calc = new Calculator();
 
 		logger.info("Suma de 3+4");
