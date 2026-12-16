@@ -4,12 +4,12 @@ import java.time.LocalDate;
 
 public class Alumno {
 
-	private String nif;
+	private int nif;
 	private String nombre;
 	private LocalDate fNac;
 	private boolean repetidor;
 	
-	public Alumno(String dni, String nombre, LocalDate fNac, boolean repetidor) {
+	public Alumno(int dni, String nombre, LocalDate fNac, boolean repetidor) {
 		super();
 		this.nif = dni;
 		this.nombre = nombre;
@@ -17,11 +17,11 @@ public class Alumno {
 		this.repetidor = repetidor;
 	}
 
-	public String getNif() {
+	public int getNif() {
 		return nif;
 	}
 
-	public void setNif(String nif) {
+	public void setNif(int nif) {
 		this.nif = nif;
 	}
 
