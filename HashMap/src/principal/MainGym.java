@@ -19,5 +19,9 @@ public class MainGym {
 		System.out.println();
 		c1.visualizar();
 		
+		System.out.println(c1.getEntCliH().containsKey("WOD-104"));
+		
 	}
 }
+normalkuntza@tartanga.eus
+zubieta

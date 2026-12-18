@@ -1,9 +1,7 @@
 package principal;
 
 import java.time.LocalDate;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.Map;
+import java.util.*;
 
 public class Cliente extends Persona {
 
@@ -37,9 +35,12 @@ public class Cliente extends Persona {
 	@Override
 	public void visualizar() {
 		
-		Iterator<Map.Entry<String,Entrenamiento>> itEntCliH=entCliH.entrySet().iterator();
+		TreeMap<String,Entrenamiento> entCliT=new TreeMap<>(entCliH);
 		
-		super.visualizar();
+		Iterator<Map.Entry<String,Entrenamiento>> itEntCliH=entCliT.descendingMap().entrySet().iterator();
+		
+		System.out.println("dni: " + super.getDni());
+		System.out.println("nom: " + super.getNom());
 		System.out.println("fecAlta: " + fecAlta);
 		System.out.println("Entrenamiento/s:");
 		

@@ -41,5 +41,11 @@ public class Trabajador extends Persona {
 	public String toString() {
 		return "Trabajador [user=" + user + ", contra=" + contra + ", cargo=" + cargo + "]";
 	}
+
+	@Override
+	public void visualizar() {
+		// TODO Auto-generated method stub
+		
+	}
 	
 }

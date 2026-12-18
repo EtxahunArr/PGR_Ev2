@@ -24,9 +24,6 @@ public abstract class Persona {
 		this.nom = nom;
 	}
 	
-	public void visualizar() {
-		System.out.println("dni: " + dni);
-		System.out.println("nom: " + nom);
-	}
+	public abstract void visualizar();
 	
 }
